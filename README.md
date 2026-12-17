@@ -64,12 +64,7 @@ The project includes:
 - Physical laboratory prototype.
 - Real-time sensor monitoring and actuator control.
 
-## Academic Information
 
-- **Institution:** Ghulam Ishaq Khan Institute (GIKI)
-- **Faculty:** Engineering Sciences
-- **Project Type:** Undergraduate Engineering Project
-- **Project Team:** Dua Amir, Ayaan Azam, and Raahim Ali
 
 ---
 
